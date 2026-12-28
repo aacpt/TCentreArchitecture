@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Environments
+.venv*/
+
+# Editors / macOS
+.DS_Store
+.vscode/
+
+# Scan checkpoints (scripts/prepare_scan.py, run_scan_task.py, run_axis_task.py)
+runs/
+
+# Tests
+tests/
